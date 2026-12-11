@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SmartClass</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+<h2>SmartClass</h2>
+<input id="email" placeholder="Email">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="masuk()">Login</button>
+<button onclick="daftar()">Daftar</button>
+</div>
+
+<div id="home" class="hidden">
+<h2>Jadwal Kuliah</h2>
+<p id="nama"></p>
+<button onclick="keluar()">Logout</button>
+
+<form id="form">
+<input id="matkul" placeholder="Mata Kuliah" required>
+<input id="dosen" placeholder="Nama Dosen" required>
+<input id="hari" placeholder="Hari" required>
+<input id="jam" placeholder="Jam" required>
+<button>Simpan Jadwal</button>
+</form>
+
+<div id="hasil"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
